@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Тимур Сергеевич — портфолио</title>
+<meta name="claude:search" content="Одностраничное портфолио вайбкодера на русском языке с разделами о работах и о себе.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef1f6;--ink:#16213a;--muted:#55607a;--accent:#2740d6;--line:#c5ccdb;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a2e;--ink:#e8ecf6;--muted:#a4aec6;--accent:#9aabff;--line:#323d5a}}
+:root[data-theme="dark"]{--bg:#121a2e;--ink:#e8ecf6;--muted:#a4aec6;--accent:#9aabff;--line:#323d5a}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif}
+.wrap{max-width:860px;margin:auto;padding:0 20px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding-top:24px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2{font-family:Unbounded,system-ui,sans-serif;line-height:1.15}
+h1{font-size:clamp(2rem,9vw,5rem);margin:72px 0 20px}
+h2{font-size:1.5rem;margin-bottom:20px}
+.lead{max-width:34em;font-size:1.2rem;color:var(--muted)}
+section{padding-top:80px}section:last-of-type{padding-bottom:40px}
+.work{display:grid;grid-template-columns:1fr 2fr;gap:8px 24px;padding:24px 0;border-top:1px solid var(--line)}
+.work h3{font-size:1.15rem}
+.work p{color:var(--muted)}
+footer{padding-top:80px;padding-bottom:40px}
+.mail{font-size:clamp(1.3rem,5vw,2rem);font-weight:600;overflow-wrap:anywhere}
+@media (max-width:560px){.work{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="#works">Работы</a>
+    <a href="#about">Обо мне</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+
+  <header>
+    <h1>Тимур<br>Сергеевич</h1>
+    <p class="lead">Вайбкодер. Создаю проекты вместе с нейросетями.</p>
+  </header>
+
+  <section id="works">
+    <h2>Работы</h2>
+    <p class="lead">Работ пока нет, но когда они появятся, я выложу их здесь.</p>
+  </section>
+
+  <section id="about">
+    <h2>Обо мне</h2>
+    <p class="lead">Занимаюсь этим не так давно, но уже немного понимаю в этой сфере и буду рад развиваться и тем самым помогать вам.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Контакты</h2>
+    <a class="mail" href="mailto:timkasidoreva@gmail.com">timkasidoreva@gmail.com</a>
+  </section>
+</div>
+</body>
+</html>
